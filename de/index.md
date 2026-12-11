@@ -14,8 +14,10 @@ description: "Speichere deine Wünsche und teile die Liste im richtigen Moment �
 
 ## Funktionen
 
-- Links, Kommentar und Fotos zu jedem Wunsch
-- Etiketten, um Wünsche zu gruppieren
-- Die ganze Liste oder Wünsche mit einem Etikett als Text oder PDF teilen
-- Erfüllte Wünsche wandern zu „Erledigte Wünsche“
-- Sicherung in Google Drive
+- Kommentar, Links und Fotos zu jedem Wunsch
+- Etiketten mit Farbe: Karten übernehmen die Farbe ihres Etiketts
+- Suche nach Titel und Kommentar, Sortierung und eigene Reihenfolge per Ziehen
+- Die ganze Liste, ein Etikett oder ausgewählte Wünsche teilen: als Text, Bild oder PDF mit Fotos
+- Erfüllte Wünsche wandern in den Tab „Erfüllt“
+- Sicherung in Google Drive, damit nichts verloren geht
+- Kostenlos, ohne Werbung und ohne Registrierung

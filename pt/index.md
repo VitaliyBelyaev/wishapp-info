@@ -14,8 +14,10 @@ description: "Salve seus desejos e, na hora certa, compartilhe a lista com amigo
 
 ## O que você pode fazer
 
-- Links, comentário e fotos em cada desejo
-- Marcadores para agrupar seus desejos
-- Compartilhe a lista inteira ou os desejos de um marcador, em texto ou PDF
-- Desejos realizados vão para «Desejos concluídos»
-- Backup no Google Drive
+- Comentário, links e fotos em cada desejo
+- Etiquetas com cor: os cartões assumem a cor da etiqueta
+- Busca por título e comentário, ordenação ou sua própria ordem arrastando
+- Compartilhe a lista inteira, uma etiqueta ou os desejos escolhidos: como texto, imagem ou PDF com fotos
+- Desejos realizados vão para a aba «Realizados»
+- Backup no Google Drive para não perder nada
+- Grátis, sem anúncios e sem cadastro

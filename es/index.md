@@ -14,8 +14,10 @@ description: "Guarda tus deseos y, cuando llegue el momento, comparte la lista c
 
 ## Qué puedes hacer
 
-- Enlaces, un comentario y fotos en cada deseo
-- Etiquetas para agrupar tus deseos
-- Comparte toda la lista o los deseos de una etiqueta, como texto o PDF
-- Los deseos cumplidos pasan a «Deseos completados»
-- Copia de seguridad en Google Drive
+- Comentario, enlaces y fotos en cada deseo
+- Etiquetas con color: las tarjetas toman el color de su etiqueta
+- Busca por título y comentario, ordena o crea tu propio orden arrastrando
+- Comparte toda la lista, una etiqueta o los deseos elegidos: como texto, imagen o PDF con fotos
+- Los deseos cumplidos pasan a la pestaña «Cumplidos»
+- Copia de seguridad en Google Drive para no perder nada
+- Gratis, sin anuncios y sin registro
