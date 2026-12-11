@@ -14,8 +14,10 @@ description: "Enregistrez vos souhaits et, le moment venu, partagez la liste ave
 
 ## Fonctionnalités
 
-- Des liens, un commentaire et des photos pour chaque souhait
-- Des libellés pour regrouper vos souhaits
-- Partagez toute la liste ou les souhaits d’un libellé, en texte ou en PDF
-- Les souhaits exaucés passent dans « Souhaits réalisés »
-- Sauvegarde sur Google Drive
+- Un commentaire, des liens et des photos pour chaque souhait
+- Des étiquettes avec une couleur : les cartes prennent celle de leur étiquette
+- Recherche par titre et commentaire, tri ou votre propre ordre en faisant glisser
+- Partage de toute la liste, d’une étiquette ou des souhaits choisis : en texte, en image ou en PDF avec photos
+- Les souhaits réalisés passent dans l’onglet « Réalisés »
+- Sauvegarde sur Google Drive pour ne rien perdre
+- Gratuit, sans publicité et sans inscription

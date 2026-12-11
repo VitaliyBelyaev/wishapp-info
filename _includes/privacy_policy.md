@@ -12,6 +12,10 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
 
+**Google account and backup**
+
+If you turn on backup, the app asks you to sign in with Google and to allow access to its own folder in your Google Drive. The app sees only the files it created there, not your other files. To show which account is connected, the app also receives the email, name and profile photo of your Google account. They are shown only on the backup screen and stay on your device: the app does not send them to me or to third parties and does not save the photo, it is loaded from Google when the screen opens. You can sign out or disconnect the account on the backup screen; disconnecting also revokes the app's access to Google Drive.
+
 The app does use third-party services that may collect information used to identify you.
 
 Link to the privacy policy of third-party service providers used by the app
@@ -58,7 +62,7 @@ These Services do not address anyone under the age of 13. I do not knowingly col
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2023-12-10
+This policy is effective as of 2026-11-20
 
 **Contact Us**
 

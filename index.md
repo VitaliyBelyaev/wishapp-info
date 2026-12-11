@@ -14,8 +14,10 @@ description: "Save your wishes and, when the time comes, share the list with fri
 
 ## What you can do
 
-- Add links, a comment and photos to each wish
-- Group wishes with labels
-- Share the whole list or the wishes with one label, as text or PDF
-- Move fulfilled wishes to completed
-- Back up your wishes to Google Drive
+- A comment, links and photos for every wish
+- Labels with colors: cards take the color of their label
+- Search by title and comment, sort, or drag cards into your own order
+- Share the whole list, one label or selected wishes: as text, a picture or a PDF with photos
+- Wishes that came true move to the “Came true” tab
+- Backup to Google Drive, so nothing is lost
+- Free, no ads and no sign-up
